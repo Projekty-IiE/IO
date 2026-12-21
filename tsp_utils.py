@@ -13,3 +13,17 @@ def tour_length(tour, d) :
     distance += d[tour[-1], tour[0]]
 
     return distance
+
+def swap(s,i,j):
+    new_s = s.copy()
+    new_s[i], new_s[j] = new_s[j], new_s[i]
+    return new_s
+
+def insert(s,i,j):
+    new_s = s.copy()
+    city = new_s.pop(i)
+    new_s.insert(j, city)
+    return new_s
+
+def invert(s, i, j):
+    return s[:i] + s[i:j + 1][::-1] + s[j+1:]
