@@ -8,8 +8,8 @@ Projekt: TSP (cz. 1) i PFSP (cz. 2) – heurystyki i metaheurystyki.
 data/        instancje od prowadzącego (Dane_TSP_29/48/76/127.xlsx)
 excel/       modele Solvera i zestawienie wyników (Najlepsze wyniki.xlsx)
 tsp_utils.py wspólne funkcje: load_data, tour_length, ruchy swap/insert/invert
-nn.ipynb     Lab 1 – najbliższy sąsiad
-IHC.ipynb    Lab 2 – sąsiedztwa, wspinaczka, IHC (potem SA, TS)
+Lab1.ipynb   Lab 1 – najbliższy sąsiad
+Lab2.ipynb   Lab 2 – sąsiedztwa, wspinaczka, IHC (potem SA, TS)
 ```
 
 Trasa w kodzie to permutacja miast 0..n-1 bez powtórzonego startu;
